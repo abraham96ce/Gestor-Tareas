@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "Comprar comida",
+    "Descripcion": "Pollo y Arroz",
+    "Completada": true
+  },
+  {
+    "Id": 2,
+    "Titulo": "Comprar herramientas el\u0000ctricas",
+    "Descripcion": "Taladro, cerrucho y destornillador",
+    "Completada": false
+  },
+  {
+    "Id": 3,
+    "Titulo": "Arreglar casa",
+    "Descripcion": "Pintar paredes",
+    "Completada": false
+  },
+  {
+    "Id": 4,
+    "Titulo": "Hacer ejercicio",
+    "Descripcion": "Correr 30 minutos",
+    "Completada": true
+  }
+]
